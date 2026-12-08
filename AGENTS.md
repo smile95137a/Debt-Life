@@ -1,0 +1,2 @@
+# Debt Life — AI 開發入口
+先讀 docs/BASELINE.md、DECISIONS.md、PROJECT_STATUS.md、OPEN_QUESTIONS.md、BACKLOG.md、TRACEABILITY.md（均位於 docs/）。v0.5 目錄僅供歷史參考；衝突以 v0.6 已確認決策為準。未確認細則不得實作。每次只做一個已核准任務，列出需求、SDD、BDD、測試、程式及 Skills 影響；不適用須說明。先 RED 再 GREEN 再 REFACTOR，保存實際命令及結果；禁止改預期值掩蓋失敗、使用真實財務資料。最多五輪修正後停止回報。金融公式及資安須人工審查。不自動合併 main 或部署。讀取 .agents/skills/spec-review/SKILL.md 及任務對應歷史 Skills（忽略已延後功能）。目前僅允許規格審查，不開始產品實作。
